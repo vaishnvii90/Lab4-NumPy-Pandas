@@ -1,0 +1,48 @@
+
+SAMPLE 1
+
+Input:
+5
+A 10
+A NA
+B 20
+B 40
+B NA
+
+Output:
+Missing Values Filled: 2
+Category Averages:
+A: 10.00
+B: 30.00
+
+
+SAMPLE 2
+
+Input:
+4
+X 2
+X 4
+Y 10
+Y NA
+
+Output:
+Missing Values Filled: 1
+Category Averages:
+X: 3.00
+Y: 10.00
+
+
+SAMPLE 3
+
+Input:
+4
+B 5
+A 10
+B 15
+A 20
+
+Output:
+Missing Values Filled: 0
+Category Averages:
+A: 15.00
+B: 10.00

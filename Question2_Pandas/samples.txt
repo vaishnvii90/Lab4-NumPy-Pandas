@@ -1,0 +1,46 @@
+
+SAMPLE 1
+
+Input:
+4
+Asha 80 90
+Ravi 55 80
+Meera 60 75
+Zoya 92 70
+
+Output:
+Eligible Students:
+Asha 80 90
+Meera 60 75
+Total Eligible: 2
+
+
+SAMPLE 2
+
+Input:
+3
+A 40 80
+B 50 60
+C 55 70
+
+Output:
+No Eligible Students
+Total Eligible: 0
+
+
+SAMPLE 3
+
+Input:
+4
+Zoya 85 90
+Asha 85 95
+Meera 90 80
+Ravi 85 88
+
+Output:
+Eligible Students:
+Meera 90 80
+Asha 85 95
+Ravi 85 88
+Zoya 85 90
+Total Eligible: 4
